@@ -78,6 +78,7 @@ public class LoginPage {
 	public void clickReset()
 	{
 		Reset_btn.click();
+		System.out.println("clicked on reset button");
 	}
 	
 	
